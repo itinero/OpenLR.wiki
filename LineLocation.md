@@ -14,5 +14,8 @@ The algorithm will work with pairs of LocationReferencePoint starting with the s
 Per two LocationReferencePoints the following steps are taken:
 
 1. Calculate candidate vertices: Find all vertices in a raduis of x-meters around the LocationReferencePoint and given them a score of (1-distance/x) or the distance from the LocationReferencePoint divided by the maximum allowed distance x and the inverted.
-2. 
+2. For each candidate vertex find all candidate edges: Get all outgoing edges that match the FormOfWay and FunctionalRoadClass in the LocationReferencePoint and calculate a score based on the matching (1 being the best possible match, 0 being the worst possible match).
+3. Calculate score for each pair of candidate vertex/edge: Multiply scores of vertex and edge to get a scrore for each pair.
+4. Choose the best pair.
+5. Calculate the shortest path to the next LocationReferencePoint.
 
