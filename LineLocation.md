@@ -26,3 +26,4 @@ After the scores are calculated a search for a best match can start using a back
 7. If the last score is higher than the current score a good match was found.
 8. If not then backtrack to step 2 excluding already checked pairs source/target pairs.
 
+When we do the above for each pair of sequential LRP's a solution has been found.
