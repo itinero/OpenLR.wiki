@@ -13,3 +13,6 @@ The algorithm will work with pairs of LocationReferencePoint starting with the s
 
 Per two LocationReferencePoints the following steps are taken:
 
+1. Calculate candidate vertices: Find all vertices in a raduis of x-meters around the LocationReferencePoint and given them a score of (1-distance/x) or the distance from the LocationReferencePoint divided by the maximum allowed distance x and the inverted.
+2. 
+
