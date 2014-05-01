@@ -11,7 +11,7 @@ The OpenLR specification leave a lot of room for interpretation about how this i
 
 First the LocationReferencePoints (LRP) will be matched to the nework and each match will recieve a score:
 
-1. Calculate candidate vertices: Find all vertices in a raduis of x-meters around the LRP and given them a score of (1-distance/x) or the distance from the LRP divided by the maximum allowed distance x and the inverted.
+1. Calculate candidate vertices: Find all vertices in a radius of x-meters around the LRP and given them a score of (1-distance/x) or the distance from the LRP divided by the maximum allowed distance x and the inverted.
 2. For each candidate vertex find all candidate edges: Get all outgoing edges that match the FormOfWay (FOW) and FunctionalRoadClass (FRC) in the LRP and calculate a score based on the matching (1 being the best possible match, 0 being the worst possible match).
 3. Calculate score for each pair of candidate vertex/edge: Add scores of vertex and edge to get a scrore for each pair and keep them associated with the LRP .
 
