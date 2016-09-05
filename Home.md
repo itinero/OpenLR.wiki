@@ -2,6 +2,19 @@ OpenLR is a tool to encode/decode location references based on the OpenLR-specif
 
 [http://www.openlr.be/](http://www.openlr.be/)
 
+## Use Cases
+
+OpenLR is used to communicate information about locations a routing network between devices and between different routing networks. It's possible to encode information linked to a part of a network in a network-agnostic way, allowing information to be stored independently of the actual edge or link id's of the network. This information can be decoding using another routing network for the same location.
+
+Information that can be encoded/decoded:
+
+- Traffic information linked to segments on the network.
+- Traffic information linked to a point on the network.
+- Statistics and history of a link between networks.
+- ...
+
+## Project structure
+
 There are two core projects:
 
 - OpenLR: Contains all location types and enumerations from the OpenLR-specification and encoding/decoding base functionality.
@@ -11,3 +24,4 @@ Test project:
 
 - OpenLR.Tests: The unitttests.
 - OpenLR.Tests.Functional: Functional testing and regression testing of actual real-life encoding/decoding scenario's.
+
