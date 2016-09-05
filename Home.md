@@ -1,4 +1,4 @@
-OpenLR is a tool to encode/decode location reference base on the OpenLR-specification:
+OpenLR is a tool to encode/decode location references based on the OpenLR-specification:
 
 [http://www.openlr.be/](http://www.openlr.be/)
 
