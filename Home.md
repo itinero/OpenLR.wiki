@@ -2,15 +2,12 @@ OpenLR is a tool to encode/decode location reference base on the OpenLR-specific
 
 [http://www.openlr.be/](http://www.openlr.be/)
 
-There is one core project:
+There is are two core projects:
 
 - OpenLR: Contains all location types and enumerations from the OpenLR-specification and encoding/decoding base functionality.
-
-Two format-specific projects:
-
-- OpenLR.Binary: Contains encoders/decoders for the OpenLR binary format.
-- OpenLR.XML: Contains encoders/decoders for the OpenLR XML format.
+- OpenLR.Geo: Contains extension methods to convert locations.
 
 Test project:
 
-- OpenLR.Tests: Contains Unitttests for all functionality in projects above.
+- OpenLR.Tests: The unitttests.
+- OpenLR.Tests.Functional: Functional testing and regression testing of actual real-life encoding/decoding scenario's.
