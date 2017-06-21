@@ -18,10 +18,18 @@ Information that can be encoded/decoded:
 There are two core projects:
 
 - OpenLR: Contains all location types and enumerations from the OpenLR-specification and encoding/decoding base functionality.
-- OpenLR.Geo: Contains extension methods to convert locations.
+- OpenLR.Geo: Contains extension methods to convert locations to Features and Geometries.
 
 Test project:
 
 - OpenLR.Tests: The unitttests.
 - OpenLR.Tests.Functional: Functional testing and regression testing of actual real-life encoding/decoding scenario's.
+
+## Usage
+
+There are two main steps in using this library. First you need to create a routable network in the form of an Itinero RouterDb. You can find more info about this [here](https://github.com/itinero/routing/wiki/RouterDb). After that load the RouterDb and create an encoder/decoder using this data.
+
+You can check the samples to learn more about how this works in code:
+
+(TODO)
 
