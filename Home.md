@@ -35,3 +35,6 @@ You can check the samples to learn more about how this works in code:
 - [Samples.NWB](https://github.com/itinero/OpenLR/tree/develop/samples/Samples.NWB): Shows how to encode/decode on top of networks in shapefile format, more info about this can also be found in the Itinero docs.
 - [Samples.EncodeRoute](https://github.com/itinero/OpenLR/tree/develop/samples/Samples.EncodeRoute): Shows how to encode/decode a route.
 
+## Help or support?
+
+Need help or support you can get in toch with us via the issue tracker, just post whatever issue you have. We can also offer support, feel free to contact use via the contact form on [itinero.tech](http://www.itinero.tech/#contact).
