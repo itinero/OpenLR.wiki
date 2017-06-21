@@ -33,7 +33,6 @@ You can check the samples to learn more about how this works in code:
 
 - [Samples.OSM](https://github.com/itinero/OpenLR/tree/develop/samples/Samples.OSM): Shows how to encode/decode on top of OSM.
 - [Samples.NWB](https://github.com/itinero/OpenLR/tree/develop/samples/Samples.NWB): Shows how to encode/decode on top of networks in shapefile format, more info about this can also be found in the Itinero docs.
-- [Samples.EncodeRoute](https://github.com/itinero/OpenLR/tree/develop/samples/Samples.EncodeRoute): Shows how to encode/decode a route.
 
 ## Help or support?
 
